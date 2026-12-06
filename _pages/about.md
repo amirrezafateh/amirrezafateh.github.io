@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Amirreza Fateh - Ph.D. Candidate in AI & Robotics"
+title: "Dr. Amirreza Fateh - Ph.D. in AI & Robotics"
 author_profile: true
 redirect_from: 
   - /about/
@@ -10,7 +10,7 @@ redirect_from:
 <div style="text-align: justify;" markdown="1">
 Welcome to my academic homepage!
 
-I am a Ph.D. candidate in Artificial Intelligence and Robotics at the Iran University of Science and Technology (IUST). 
+I hold a Ph.D. in Artificial Intelligence and Robotics at the Iran University of Science and Technology (IUST). 
 
 My research lies at the intersection of Computer Vision and Medical Imaging, with a specific focus on making deep learning models more efficient and adaptable in real-world scenarios. I am particularly interested in developing lightweight adapters, prompt engineering strategies for foundation models (such as the Segment Anything Model - SAM), and advancing few-shot semantic segmentation techniques for clinical and remote sensing applications.
 
@@ -28,8 +28,10 @@ My research lies at the intersection of Computer Vision and Medical Imaging, wit
 * **Document Analysis:** OCR, Layout Analysis, Multilingual Handwriting Recognition
 
 ## 📢 Recent News
-* **[Early 2026]** Our paper "Adapting SAM with a Triple-Prompt Strategy for One-Shot Semantic Segmentation" was published in *Neurocomputing*.
-* **[Early 2026]** Released the **BRISC** dataset and the Swin-HAFNet architecture for Brain Tumor Segmentation and Classification. We are thrilled that the dataset has already reached **nearly 10,000 downloads!**
+* **[2027]** Published my single-author paper, "Decoupling Semantic Identity and Structural Boundaries for Few-Shot Remote Sensing Segmentation," in Expert Systems with Applications.
+* **[2027]** Our paper, "Enhancing MedSAM with a Lightweight Box Predictor for Medical Image Segmentation," was published in Biomedical Signal Processing and Control.
+* **[2026]** Our paper "Adapting SAM with a Triple-Prompt Strategy for One-Shot Semantic Segmentation" was published in *Neurocomputing*.
+* **[2026]** Released the **BRISC** dataset and the Swin-HAFNet architecture for Brain Tumor Segmentation and Classification. We are thrilled that the dataset has already reached **nearly 10,000 downloads!**
 * **[2022 - Present]** Continuing my role as Lab Coordinator, where I mentor M.Sc. and Bachelor's students in their thesis projects.
 
 ## 🤝 Academic Service
