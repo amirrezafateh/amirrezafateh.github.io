@@ -17,6 +17,7 @@ By pushing the boundaries of <strong>Medical Image Analysis</strong>, <strong>Co
 ## 🌟 Core Computer Vision & Foundation Models
 Focusing on few-shot learning, semantic segmentation, and adapting large foundation models (like SAM) for specialized tasks.
 
+* **A. Fateh**. "Decoupling semantic identity and structural boundaries for few-shot remote sensing segmentation." **_Expert Systems with Applications_**,Published 2027. [Link](https://www.sciencedirect.com/science/article/pii/S0957417426031842)
 * **A. Fateh**, M. Mohammadi, M. Jahed Motlagh. "Adapting SAM with a Triple-Prompt Strategy for One-Shot Semantic Segmentation." **_Neurocomputing_**,Published 2026. [Link](https://doi.org/10.1016/j.neucom.2026.133301)
 * F. Askari, **A. Fateh**, M. Mohammadi. "Enhancing Few-Shot Image Classification through Learnable Multi-Scale Embedding and Attention Mechanisms." **_Neural Networks_**,Published 2025. [Link](https://doi.org/10.1016/j.neunet.2025.107339)
 * **A. Fateh**, M. Mohammadi, M. Jahed Motlagh. "MSDNet: Multi-Scale Decoder for Few-Shot Semantic Segmentation via Transformer-Guided Prototyping." **_Image and Vision Computing_**,Published 2025. [Link](https://www.sciencedirect.com/science/article/pii/S0262885625002604)
@@ -26,6 +27,7 @@ Focusing on few-shot learning, semantic segmentation, and adapting large foundat
 ## 🏥 Medical Image Analysis & Diagnostics
 Applying advanced multi-scale refinement and segmentation to critical healthcare challenges, from brain tumors to respiratory diseases.
 
+* A. Movahedisefat, **A. Fateh**, M. Mohammadi. "Enhancing MedSAM with a lightweight Box Predictor for medical image segmentation." **_Biomedical Signal Processing and Control_**,Published 2025. [Link](https://www.sciencedirect.com/science/article/pii/S1746809426018823)
 * **A. Fateh**, Y. Rezvani, S. Moayedi, S. Rezvani, F. Fateh, M. Fateh, V. Abolghasemi. "BRISC: Annotated Dataset for Brain Tumor Segmentation and Classification." **_Scientific Data_**, Published 2026. [Link](https://www.nature.com/articles/s41597-026-06753-y)
 * A. Saber, M. Sharifi Fakhim, **A. Fateh**, M. Fateh. "A Lightweight Multi-Scale Refinement Network for Gastrointestinal Disease Classification." **_Expert Systems with Applications_**,Published 2026. [Link](https://www.sciencedirect.com/science/article/abs/pii/S0957417425046056)
 * S. Rezvani, M. Fateh, Y. Jalali, **A. Fateh**. "FusionLungNet: Multi-Scale Fusion Convolution with Refinement Network for Lung CT Image Segmentation." **_Biomedical Signal Processing and Control_**,Published 2025. [Link](https://doi.org/10.1016/j.bspc.2025.107858)
