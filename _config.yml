@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Amirreza Fateh"
+title                    : "Dr. Amirreza Fateh"
 title_separator          : "-"
-name                     : &name "Amirreza Fateh"
-description              : &description "Academic portfolio of Amirreza Fateh, PhD candidate in Computer Engineering specializing in computer vision, few-shot learning, and medical imaging."   # Update this with a general description of your site, this is the default if not overridden by a page
+name                     : &name "Dr. Amirreza Fateh"
+description              : &description "Academic portfolio of Dr. Amirreza Fateh, Ph.D. in Computer Engineering specializing in computer vision, few-shot learning, and medical imaging."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://amirrezafateh.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -24,9 +24,9 @@ repository               : "amirrezafateh/amirrezafateh.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Amirreza Fateh"
+  name             : "Dr. Amirreza Fateh"
   pronouns         : 
-  bio              : "PhD candidate in Computer Engineering working on computer vision, few-shot learning, and medical imaging."
+  bio              : "PhD in Computer Engineering working on computer vision, few-shot learning, and medical imaging."
   location         : "Tehran, Iran"
   employer         : "Iran University of Science and Technology"
   uri              : 
